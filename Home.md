@@ -4,5 +4,12 @@
 
 ## 備戰
 
+### 裝備
+  * [傳說小工具](https://toolsofrov.herokuapp.com/)
+
+### 奧義
+
+### 魔紋
+
 ## 英雄
   * [[英雄列表|Hero_List]]

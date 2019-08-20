@@ -1,0 +1,213 @@
+# 傳說對決 英雄列表
+
+## Kahlii 卡莉
+  * Mage
+## Taara 塔拉
+  * Tank
+## Mganga 穆加爵
+  * Mage/Support
+## Alice 愛麗絲
+  * Support
+## Ormarr 渥馬爾
+  * Warrior
+## Chaugnar 查戈納爾
+  * Support
+## Krixi 克里希
+  * Mage
+## Valhein 凡恩
+  * Marksman
+## Thane 薩尼
+  * Tank
+## Veera 薇菈
+  * Mage
+## Azzen'Ka 阿茲卡
+  * Mage
+## Toro 牛魔王
+  * Tank
+## Zephys 瑟菲斯
+  * Warrior
+## Mina 美娜
+  * Tank
+## Zanis 趙雲
+
+## Lu Bu 呂布
+
+## Yorn 勇
+
+## Omega 歐米茄
+
+## Gildur 哥德爾
+
+## Butterfly 刀鋒寶貝
+
+## Violet 堇
+
+## Diaochan 貂蟬
+
+## Nakroth 納克羅斯
+
+## Grakk 夸克
+
+## Fennik 菲尼克
+  * Marksman
+## Aleister 阿萊斯特
+
+## Lumburr 朗博
+
+## Cresht 克萊斯
+
+## Natalya 娜塔亞
+
+## Jinna 金納
+
+## Peura/Payna 佩娜
+  * 輔助
+  * 2017/01/05 蒐集配娜碎片
+
+## Maloch 馬洛斯
+
+## Wukong 悟空
+
+## Ilumia 盧蜜亞
+
+## Arthur 莫托斯
+
+## Kriknak 科里納卡
+
+## Airi 愛里
+
+## Preyta/Preeta 普雷塔
+
+## Batman 蝙蝠俠
+
+## Slimz 史蘭茲
+
+## Raz 拉茲
+
+## Skud 司科德
+  * Warrior
+## Lauriel 蘿兒
+  * Mage/Assassin
+## Zuka 祖卡
+
+## Ignis 伊耿士
+
+## Murad 莫拉
+
+## The Joker 小丑
+
+## Zill 齊爾
+
+## Tel'Annas 特爾安娜絲
+  * Marksman [[https://moba.garena.tw/game/hero/46|Hero page]]
+  * **Story**
+    * //告別沉湎千年的夢境之後，甦醒的精靈族女王特爾安娜絲，再一次煥發出了宛如晨星般的璀璨光芒。//
+    * 
+    * 作為第一次黑暗入侵的見證者和抵抗者，特爾安娜絲和她超凡的射術，已成為吟游詩人口中的傳奇。正是她在決戰中神乎其技的表現，一箭洞穿黑暗之主的要害，使後者含恨隕落，才讓失去眾神庇護的生靈平安度過那次危機。
+    * 但由於黑暗之主臨死前的瘋狂反噬，特爾安娜絲的身體和精神，都遭到了黑暗力量的侵蝕。她不得不自我封印，用陷入長達千年的沉睡，化解體內的狂躁黑暗力量。繼承了黑暗之主遺產的馬洛斯，千年來一直試圖打破封印，奪回特爾安娜絲體內的黑暗力量，然而封印的堅固遠遠超出他的想像。
+    * 借助第二次黑暗入侵的契機，馬洛斯用瘋狂的殺戮血洗暗影森林，迫使特爾安娜絲自行解開封印重返戰場。千年的時光，未曾在她的絕世容顏留下任何痕跡；強大但規則的力量湧動，則昭示著她已經能夠操控暴躁的黑暗之力。面對由惡魔、亡靈和墮落者組成的黑暗大軍，特爾安娜絲將再次用她的箭，捍衛萬物生靈的生命與尊嚴。
+    * 
+    * //“晨星的光芒，將一直守護大地的安寧！”//
+  * **Video**
+    * {{youtube>9r0NW2U3azU?small}}
+## Kil'Groth 凱格路士
+
+## Arduin 阿杜恩
+
+## Astrid 艾翠絲
+
+## Ryoma 龍馬
+
+## Moren 摩恩
+
+## Xeniel 贊尼爾
+
+## Superman 超人
+
+## Wonder Woman 神力女超人
+
+## Lindis 琳蒂
+
+## Tulen 圖倫
+
+## Teemee 提米
+
+## Omen 夜叉
+
+## Max 麥克思
+
+## Liliana 莉莉安 (Lilianna)
+
+## Wisp 靈靈
+
+## The Flash 閃電俠
+
+## Rourke 洛克
+
+## Arum 艾瑞
+
+## Marja 瑪迦
+  * 法師
+  * 2018/06/15 直購 18888/490
+
+## Baldum 伯頓
+
+## Roxi 諾可西 (Roxie)
+
+## Amily 艾蜜莉 (Emily)
+
+## Annette 安奈特
+
+## Y'bneth 古木
+
+## Ruike 瑞克 (Richter)
+
+## Wiro 維羅
+
+## Elsu 蘇
+  * 2018/ 贊尼爾聖典
+
+## Quillen 奎倫
+
+## Sephera 瀾
+
+## Veres 緋淚
+
+## D'arcy 達爾西
+  * 2018/ 贊尼爾聖典
+  * 2019/05/03 直購 23888/690
+
+## Capheny 卡芬妮
+  * 射手
+  * 2019/02/05 直購 20888/590
+
+## Florentino 弗洛倫
+
+## Hayate 亥犽
+  * 射手
+  * 2019/03/15 直購 20888/590
+
+## 埃羅
+  * 戰士
+  * 2019/04/03 直購 20888/590
+
+## Yena 葉娜
+  * 戰士
+  * 2019/05/27 贊尼爾聖典 第7篇章
+
+## Enzo 銀晝
+  * 刺客
+  * 2019/06/14 直購 20888/590
+
+## Zip 皮皮
+  * 輔助
+  * 2019/07/08 贊尼爾聖典 第8篇章
+
+## Qi 筱清
+  * 戰士
+  * 2019/07/26 直購 20888/590
+
+## Siluca 希露卡
+  * Marksman 射手
+  * 2019/08/12 希露卡旺旺箱(888金幣)
+  * 2019/08/14 直購 20888/590

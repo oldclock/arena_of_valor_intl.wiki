@@ -1,17 +1,17 @@
 # 傳說對決 英雄列表
 
 ## Kahlii 卡莉
-  * Mage
+  * Mage 法師
 ## Taara 塔拉
-  * Tank
+  * Tank/Warrior 坦克/戰士
 ## Mganga 穆加爵
-  * Mage/Support
+  * Mage/Support 法師/輔助
 ## Alice 愛麗絲
-  * Support
+  * Support 輔助
 ## Ormarr 渥馬爾
-  * Warrior
+  * Warrior 戰士
 ## Chaugnar 查戈納爾
-  * Support
+  * Support 輔助
 ## Krixi 克里希
   * Mage
 ## Valhein 凡恩
@@ -170,42 +170,52 @@
 ## Quillen 奎倫
 
 ## Sephera 瀾
+  * [[詳細介紹|Hero_Sephera]]
 
 ## Veres 緋淚
+  * [[詳細介紹|Hero_Veres]]
 
 ## D'arcy 達爾西
   * 2018/ 贊尼爾聖典
   * 2019/05/03 直購 23888/690
+  * [[詳細介紹|Hero_Darcy]]
 
 ## Capheny 卡芬妮
-  * 射手
+  * Marksman 射手
   * 2019/02/05 直購 20888/590
+  * [[詳細介紹|Hero_Capheny]]
 
 ## Florentino 弗洛倫
+  * [[詳細介紹|Hero_Florentino]]
 
 ## Hayate 亥犽
-  * 射手
+  * Marksman 射手
   * 2019/03/15 直購 20888/590
+  * [[詳細介紹|Hero_Hayate]]
 
 ## 埃羅
-  * 戰士
+  * Warrior 戰士
   * 2019/04/03 直購 20888/590
 
 ## Yena 葉娜
-  * 戰士
+  * Warrior 戰士
   * 2019/05/27 贊尼爾聖典 第7篇章
+  * [[詳細介紹|Hero_Yena]]
 
 ## Enzo 銀晝
-  * 刺客
+  * Assassin 刺客
   * 2019/06/14 直購 20888/590
+  * [[詳細介紹|Hero_Enzo]]
 
 ## Zip 皮皮
-  * 輔助
+  * Support 輔助
   * 2019/07/08 贊尼爾聖典 第8篇章
+  * [[詳細介紹|Hero_Zip]]
 
 ## Qi 筱清
-  * 戰士
+  * Warrior 戰士
   * 2019/07/26 直購 20888/590
+  * [[詳細介紹|Hero_Qi]]
 
 ## Siluca 希露卡
   * Marksman 射手

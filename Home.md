@@ -7,8 +7,8 @@
 
   * [[裝備|Items]]
     * [傳說小工具](https://toolsofrov.herokuapp.com/)
-  * [[奧義|奧義]]
-  * [[魔紋|魔紋]]
+  * [[奧義|Arcana_system]]
+  * [[魔紋|Enchantment_system]]
 
 ## 英雄
   * [[英雄列表|Hero_List]]

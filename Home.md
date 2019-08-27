@@ -5,8 +5,8 @@
 
 ## 備戰
 
-### 裝備
-  * [傳說小工具](https://toolsofrov.herokuapp.com/)
+  * [[裝備|Items]]
+    * [傳說小工具](https://toolsofrov.herokuapp.com/)
 
 ### 奧義
 

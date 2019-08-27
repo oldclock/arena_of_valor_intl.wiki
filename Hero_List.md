@@ -170,13 +170,18 @@
 ## Quillen 奎倫
 
 ## Sephera 瀾
+  * Mage/Support 法師/輔助
+  * 2018/12/07 直購 18888/490
   * [[詳細介紹|Hero_Sephera]]
 
 ## Veres 緋淚
+  * Warrior/Assassin 戰士/刺客
+  * 2019/01/04 直購 20888/590
   * [[詳細介紹|Hero_Veres]]
 
 ## D'arcy 達爾西
-  * 2018/ 贊尼爾聖典
+  * Mage 法師
+  * 2019/01/21 贊尼爾聖典第4篇章
   * 2019/05/03 直購 23888/690
   * [[詳細介紹|Hero_Darcy]]
 
@@ -186,7 +191,7 @@
   * [[詳細介紹|Hero_Capheny]]
 
 ## Florentino 弗洛倫
-  * Assassin 刺客
+  * Warrior/Assassin 戰士/刺客
   * 2019/02/22 直購 20888/590
   * [[詳細介紹|Hero_Florentino]]
 
@@ -228,3 +233,8 @@
 
 ## 依夏
   * Mage 法師
+
+## 蘭鐸
+  * Marksman 射手
+
+## 安格列

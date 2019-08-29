@@ -11,4 +11,4 @@
   * [[魔紋|Enchantment_system]]
 
 ## 英雄
-  * [[英雄列表|Hero_List]]
+  * [[英雄列表|Heroes]]

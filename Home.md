@@ -1,4 +1,4 @@
-# Arena of Valor (傳說對決)
+# Arena of Valor
 
 ## 改版資訊
   * [[改版歷史|Version_history]]

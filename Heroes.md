@@ -99,6 +99,7 @@
 ## Zill 齊爾
 
 ## Tel'Annas 特爾安娜絲
+  * [[詳細介紹|Hero_TelAnnas]]
   * Marksman [[https://moba.garena.tw/game/hero/46|Hero page]]
   * **Story**
     * //告別沉湎千年的夢境之後，甦醒的精靈族女王特爾安娜絲，再一次煥發出了宛如晨星般的璀璨光芒。//
@@ -149,25 +150,35 @@
 ## Marja 瑪迦
   * 法師
   * 2018/06/15 直購 18888/490
+  * [[詳細介紹|Hero_Marja]]
 
 ## Baldum 伯頓
+  * [[詳細介紹|Hero_Baldum]]
 
-## Roxi 諾可西 (Roxie)
+## Roxie 諾可西 (Roxi)
+  * [[詳細介紹|Hero_Roxie]]
 
 ## Amily 艾蜜莉 (Emily)
+  * [[詳細介紹|Hero_Amily]]
 
 ## Annette 安奈特
+  * [[詳細介紹|Hero_Annette]]
 
 ## Y'bneth 古木
+  * [[詳細介紹|Hero_Ybneth]]
 
-## Ruike 瑞克 (Richter)
+## Richter 瑞克 (Ruike)
+  * [[詳細介紹|Hero_Richter]]
 
 ## Wiro 維羅
+  * [[詳細介紹|Hero_Wiro]]
 
 ## Elsu 蘇
-  * 2018/ 贊尼爾聖典
+  * 2018/ 贊尼爾聖典第2篇章
+  * [[詳細介紹|Hero_Elsu]]
 
 ## Quillen 奎倫
+  * [[詳細介紹|Hero_Quillen]]
 
 ## Sephera 瀾
   * Mage/Support 法師/輔助

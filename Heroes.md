@@ -217,8 +217,9 @@
   * [[詳細介紹|Hero_Errol]]
 
 ## Yena 葉娜
-  * Warrior 戰士
+  * Warrior/Assassin 戰士/刺客 (突進/收割)
   * 2019/05/27 贊尼爾聖典 第7篇章
+  * 2019/08/30 直購 23888/690
   * [[詳細介紹|Hero_Yena]]
 
 ## Enzo 銀晝

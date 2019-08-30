@@ -13,7 +13,7 @@
     * [![【玩家投稿】『全服最強筱清』心之契約實測！大絕修正完美壁咚【DreamLin】](https://img.youtube.com/vi/uqtg7StAD_w/0.jpg))](https://www.youtube.com/watch?v=uqtg7StAD_w)
 ## 改版資訊
   * 2019/08/27
-    * 技能3：浩然一炁</br>
-        修復了一個BUG，曾導致筱清身後的推人判定小於預期</br>
+    * 技能3：浩然一炁<br>
+        修復了一個BUG，曾導致筱清身後的推人判定小於預期<br>
         另外筱清的擊退距離不再受韌性減免，期待更多的壁咚吧~
     * [08 / 27（二）傳說對決「心之契約」版本更新公告](https://moba.garena.tw/news/show/1965)

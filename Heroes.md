@@ -1,5 +1,138 @@
 # 傳說對決 英雄列表
 
+## 依夏
+  * Mage 法師 (團控)
+  * 2019/09/06 ?
+
+## Siluca 希露卡
+  * Marksman 射手
+  * 2019/08/12 希露卡旺旺箱(888金幣)
+  * 2019/08/14 直購 20888/590
+  * [[詳細介紹|Hero_Siluca]]
+
+## Qi 筱清
+  * Warrior/Tank 戰士/坦克 (突進/團控)
+  * 2019/07/26 直購 20888/590
+  * [[詳細介紹|Hero_Qi]]
+
+## Zip 皮皮
+  * Support/Tank 輔助/坦克 (突進/團控)
+  * 2019/07/08 贊尼爾聖典 第8篇章
+  * [[詳細介紹|Hero_Zip]]
+
+## Enzo 銀晝
+  * Assassin 刺客 (突進/收割)
+  * 2019/06/14 直購 20888/590
+  * [[詳細介紹|Hero_Enzo]]
+
+## Yena 葉娜
+  * Warrior/Assassin 戰士/刺客 (突進/收割)
+  * 2019/05/27 贊尼爾聖典 第7篇章
+  * 2019/08/30 直購 23888/690
+  * [[詳細介紹|Hero_Yena]]
+
+## Errol 埃羅
+  * Warrior 戰士
+  * 2019/04/03 直購 20888/590
+  * [[詳細介紹|Hero_Errol]]
+
+## Hayate 亥犽
+  * Marksman 射手
+  * 2019/03/15 直購 20888/590
+  * [[詳細介紹|Hero_Hayate]]
+
+## Florentino 弗洛倫
+  * Warrior/Assassin 戰士/刺客
+  * 2019/02/22 直購 20888/590
+  * [[詳細介紹|Hero_Florentino]]
+
+## Capheny 卡芬妮
+  * Marksman 射手
+  * 2019/02/05 直購 20888/590
+  * [[詳細介紹|Hero_Capheny]]
+
+## D'arcy 達爾西
+  * Mage 法師
+  * 2019/01/21 贊尼爾聖典 第4篇章
+  * 2019/05/03 直購 23888/690
+  * [[詳細介紹|Hero_Darcy]]
+
+## Veres 緋淚
+  * Warrior/Assassin 戰士/刺客
+  * 2019/01/04 直購 20888/590
+  * [[詳細介紹|Hero_Veres]]
+
+## Sephera 瀾
+  * Mage/Support 法師/輔助
+  * 2018/12/07 直購 18888/490
+  * [[詳細介紹|Hero_Sephera]]
+
+## Quillen 奎倫
+  * [[詳細介紹|Hero_Quillen]]
+
+## Elsu 蘇
+  * Marksman/Assassin 射手/刺客
+  * 2018/ 贊尼爾聖典 第2篇章
+  * [[詳細介紹|Hero_Elsu]]
+
+## Wiro 維羅
+  * [[詳細介紹|Hero_Wiro]]
+
+## Richter 瑞克 (Ruike)
+  * [[詳細介紹|Hero_Richter]]
+
+## Y'bneth 古木
+  * [[詳細介紹|Hero_Ybneth]]
+
+## Annette 安奈特
+  * [[詳細介紹|Hero_Annette]]
+
+## Amily 艾蜜莉 (Emily)
+  * [[詳細介紹|Hero_Amily]]
+
+## Roxie 諾可西 (Roxi)
+  * Tank/Warrior 坦克/戰士
+  * [[詳細介紹|Hero_Roxie]]
+
+## Baldum 伯頓
+  * [[詳細介紹|Hero_Baldum]]
+
+## Marja 瑪迦
+  * Mage/Tank 法師/坦克
+  * 2018/06/15 直購 18888/490
+  * [[詳細介紹|Hero_Marja]]
+
+## Arum 艾瑞
+  * [[詳細介紹|Hero_Arum]]
+
+## Rourke 洛克
+  * Warrior/Marksman 戰士/射手
+  * [[詳細介紹|Hero_Rourke]]
+
+## The Flash 閃電俠
+  * Mage/Assassin 法師/刺客
+  * [[詳細介紹|Hero_TheFlash]]
+
+## Wisp 靈靈
+  * Marksman 射手
+  * [[詳細介紹|Hero_Wisp]]
+
+## Liliana 莉莉安 (Lilianna)
+  * Mage/Assassin 法師/刺客
+  * [[詳細介紹|Hero_Liliana]]
+
+## Max 麥克思
+  * [[詳細介紹|Hero_Max]]
+
+## Omen 夜叉
+  * [[詳細介紹|Hero_Omen]]
+
+## Teemee 提米
+  * [[詳細介紹|Hero_Teemee]]
+
+
+
+
 ## Kahlii 卡莉
   * Mage 法師
 ## Taara 塔拉
@@ -131,132 +264,16 @@
 
 ## Tulen 圖倫
 
-## Teemee 提米
 
-## Omen 夜叉
 
-## Max 麥克思
-
-## Liliana 莉莉安 (Lilianna)
-
-## Wisp 靈靈
-
-## The Flash 閃電俠
-
-## Rourke 洛克
-
-## Arum 艾瑞
-
-## Marja 瑪迦
-  * 法師
-  * 2018/06/15 直購 18888/490
-  * [[詳細介紹|Hero_Marja]]
-
-## Baldum 伯頓
-  * [[詳細介紹|Hero_Baldum]]
-
-## Roxie 諾可西 (Roxi)
-  * [[詳細介紹|Hero_Roxie]]
-
-## Amily 艾蜜莉 (Emily)
-  * [[詳細介紹|Hero_Amily]]
-
-## Annette 安奈特
-  * [[詳細介紹|Hero_Annette]]
-
-## Y'bneth 古木
-  * [[詳細介紹|Hero_Ybneth]]
-
-## Richter 瑞克 (Ruike)
-  * [[詳細介紹|Hero_Richter]]
-
-## Wiro 維羅
-  * [[詳細介紹|Hero_Wiro]]
-
-## Elsu 蘇
-  * 2018/ 贊尼爾聖典 第2篇章
-  * [[詳細介紹|Hero_Elsu]]
-
-## Quillen 奎倫
-  * [[詳細介紹|Hero_Quillen]]
-
-## Sephera 瀾
-  * Mage/Support 法師/輔助
-  * 2018/12/07 直購 18888/490
-  * [[詳細介紹|Hero_Sephera]]
-
-## Veres 緋淚
-  * Warrior/Assassin 戰士/刺客
-  * 2019/01/04 直購 20888/590
-  * [[詳細介紹|Hero_Veres]]
-
-## D'arcy 達爾西
-  * Mage 法師
-  * 2019/01/21 贊尼爾聖典 第4篇章
-  * 2019/05/03 直購 23888/690
-  * [[詳細介紹|Hero_Darcy]]
-
-## Capheny 卡芬妮
-  * Marksman 射手
-  * 2019/02/05 直購 20888/590
-  * [[詳細介紹|Hero_Capheny]]
-
-## Florentino 弗洛倫
-  * Warrior/Assassin 戰士/刺客
-  * 2019/02/22 直購 20888/590
-  * [[詳細介紹|Hero_Florentino]]
-
-## Hayate 亥犽
-  * Marksman 射手
-  * 2019/03/15 直購 20888/590
-  * [[詳細介紹|Hero_Hayate]]
-
-## Errol 埃羅
-  * Warrior 戰士
-  * 2019/04/03 直購 20888/590
-  * [[詳細介紹|Hero_Errol]]
-
-## Yena 葉娜
-  * Warrior/Assassin 戰士/刺客 (突進/收割)
-  * 2019/05/27 贊尼爾聖典 第7篇章
-  * 2019/08/30 直購 23888/690
-  * [[詳細介紹|Hero_Yena]]
-
-## Enzo 銀晝
-  * Assassin 刺客
-  * 2019/06/14 直購 20888/590
-  * [[詳細介紹|Hero_Enzo]]
-
-## Zip 皮皮
-  * Support 輔助
-  * 2019/07/08 贊尼爾聖典 第8篇章
-  * [[詳細介紹|Hero_Zip]]
-
-## Qi 筱清
-  * Warrior 戰士
-  * 2019/07/26 直購 20888/590
-  * [[詳細介紹|Hero_Qi]]
-
-## Siluca 希露卡
-  * Marksman 射手
-  * 2019/08/12 希露卡旺旺箱(888金幣)
-  * 2019/08/14 直購 20888/590
-  * [[詳細介紹|Hero_Siluca]]
-
-## 依夏
-  * Mage 法師 (團控)
-
+------
 ## 蘭鐸
   * Marksman 射手 (突進/收割)
-
 ## 安格列
   * Warrior/Assassin 戰士/刺客 (突進)
-
 ## 狄拉克
   * Mage 法師 (團控)
-
 ## 卡瑞茲
   * Support 輔助 (團控)
-
 ## 綺蘿
   * Assassin/Mage 刺客/法師 (突進/收割)

@@ -6,7 +6,7 @@
 ## 備戰
 
   * [[裝備|Items]]
-    * [傳說小工具](https://toolsofrov.herokuapp.com/)
+    * [傳說小工具](https://toolsofrov.herokuapp.com/) ([Android](https://play.google.com/store/apps/details?id=tw.blogspot.bradnopitt.toolsofrov))
   * [[奧義|Arcana_system]]
   * [[魔紋|Enchantment_system]]
 

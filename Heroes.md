@@ -1,8 +1,9 @@
 # 傳說對決 英雄列表
 
-## 依夏
+## Ishar 依夏
   * Mage 法師 (團控)
-  * 2019/09/06 ?
+  * 2019/09/06 直購 20888/590
+  * [[詳細介紹|Hero_Ishar]]
 
 ## Siluca 希露卡
   * Marksman 射手
@@ -130,106 +131,25 @@
 ## Teemee 提米
   * [[詳細介紹|Hero_Teemee]]
 
+## Tulen 圖倫
 
+## Lindis 琳蒂
 
+## Wonder Woman 神力女超人
 
-## Kahlii 卡莉
-  * Mage 法師
-## Taara 塔拉
-  * Tank/Warrior 坦克/戰士
-## Mganga 穆加爵
-  * Mage/Support 法師/輔助
-## Alice 愛麗絲
-  * Support 輔助
-## Ormarr 渥馬爾
-  * Warrior 戰士
-## Chaugnar 查戈納爾
-  * Support 輔助
-## Krixi 克里希
-  * Mage
-## Valhein 凡恩
-  * Marksman
-## Thane 薩尼
-  * Tank
-## Veera 薇菈
-  * Mage
-## Azzen'Ka 阿茲卡
-  * Mage
-## Toro 牛魔王
-  * Tank
-## Zephys 瑟菲斯
-  * Warrior
-## Mina 美娜
-  * Tank
-## Zanis 趙雲
+## Superman 超人
 
-## Lu Bu 呂布
+## Xeniel 贊尼爾
 
-## Yorn 勇
+## Moren 摩恩
 
-## Omega 歐米茄
+## Ryoma 龍馬
 
-## Gildur 哥德爾
+## Astrid 艾翠絲
 
-## Butterfly 刀鋒寶貝
+## Arduin 阿杜恩
 
-## Violet 堇
-
-## Diaochan 貂蟬
-
-## Nakroth 納克羅斯
-
-## Grakk 夸克
-
-## Fennik 菲尼克
-  * Marksman
-## Aleister 阿萊斯特
-
-## Lumburr 朗博
-
-## Cresht 克萊斯
-
-## Natalya 娜塔亞
-
-## Jinna 金納
-
-## Peura/Payna 佩娜
-  * 輔助
-  * 2017/01/05 蒐集配娜碎片
-
-## Maloch 馬洛斯
-
-## Wukong 悟空
-
-## Ilumia 盧蜜亞
-
-## Arthur 莫托斯
-
-## Kriknak 科里納卡
-
-## Airi 愛里
-
-## Preyta/Preeta 普雷塔
-
-## Batman 蝙蝠俠
-
-## Slimz 史蘭茲
-
-## Raz 拉茲
-
-## Skud 司科德
-  * Warrior
-## Lauriel 蘿兒
-  * Mage/Assassin
-## Zuka 祖卡
-
-## Ignis 伊耿士
-
-## Murad 莫拉
-
-## The Joker 小丑
-
-## Zill 齊爾
+## Kil'Groth 凱格路士
 
 ## Tel'Annas 特爾安娜絲
   * [[詳細介紹|Hero_TelAnnas]]
@@ -244,33 +164,127 @@
     * //“晨星的光芒，將一直守護大地的安寧！”//
   * **Video**
     * {{youtube>9r0NW2U3azU?small}}
-## Kil'Groth 凱格路士
 
-## Arduin 阿杜恩
+## Zill 齊爾
 
-## Astrid 艾翠絲
+## The Joker 小丑
 
-## Ryoma 龍馬
+## Murad 莫拉
 
-## Moren 摩恩
+## Ignis 伊耿士
 
-## Xeniel 贊尼爾
+## Zuka 祖卡
 
-## Superman 超人
+## Lauriel 蘿兒
+  * Mage/Assassin
 
-## Wonder Woman 神力女超人
+## Skud 司科德
+  * Warrior
 
-## Lindis 琳蒂
+## Raz 拉茲
 
-## Tulen 圖倫
+## Slimz 史蘭茲
 
+## Batman 蝙蝠俠
 
+## Preyta/Preeta 普雷塔
+
+## Airi 愛里
+
+## Kriknak 科里納卡
+
+## Arthur 莫托斯
+
+## Ilumia 盧蜜亞
+
+## Wukong 悟空
+
+## Maloch 馬洛斯
+
+## Peura/Payna 佩娜
+  * Support 輔助
+  * 2017/01/05 蒐集配娜碎片
+
+## Jinna 金納
+
+## Natalya 娜塔亞
+
+## Cresht 克萊斯
+
+## Lumburr 朗博
+
+## Aleister 阿萊斯特
+
+## Fennik 菲尼克
+  * Marksman 射手
+
+## Grakk 夸克
+
+## Nakroth 納克羅斯
+
+## Diaochan 貂蟬
+
+## Violet 堇
+
+## Butterfly 刀鋒寶貝
+
+## Gildur 哥德爾
+
+## Omega 歐米茄
+
+## Yorn 勇
+
+## Lu Bu 呂布
+
+## Zanis 趙雲
+
+## Mina 美娜
+  * Tank
+
+## Zephys 瑟菲斯
+  * Warrior
+
+## Toro 牛魔王
+  * Tank
+
+## Azzen'Ka 阿茲卡
+  * Mage
+
+## Veera 薇菈
+  * Mage
+
+## Thane 薩尼
+  * Tank
+
+## Valhein 凡恩
+  * Marksman
+
+## Krixi 克里希
+  * Mage
+
+## Chaugnar 查戈納爾
+  * Support 輔助
+
+## Ormarr 渥馬爾
+  * Warrior 戰士
+
+## Alice 愛麗絲
+  * Support 輔助
+
+## Mganga 穆加爵
+  * Mage/Support 法師/輔助
+
+## Taara 塔拉
+  * Tank/Warrior 坦克/戰士
+
+## Kahlii 卡莉
+  * Mage 法師
 
 ------
-## 蘭鐸
-  * Marksman 射手 (突進/收割)
 ## 安格列
   * Warrior/Assassin 戰士/刺客 (突進)
+## 蘭鐸
+  * Marksman 射手 (突進/收割)
 ## 狄拉克
   * Mage 法師 (團控)
 ## 卡瑞茲

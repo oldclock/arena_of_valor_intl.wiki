@@ -74,6 +74,7 @@
   * [[詳細介紹|Hero_Sephera]]
 
 ## Quillen 奎倫
+  * Assassin 刺客
   * [[詳細介紹|Hero_Quillen]]
 
 ## Elsu 蘇
@@ -98,6 +99,7 @@
 
 ## Roxie 諾可西 (Roxi)
   * Tank/Warrior 坦克/戰士
+  * 2018/07/20 直購 20888/590
   * [[詳細介紹|Hero_Roxie]]
 
 ## Baldum 伯頓
@@ -117,6 +119,7 @@
 
 ## The Flash 閃電俠
   * Mage/Assassin 法師/刺客
+  * 2018/04/13 直購 23888/690
   * [[詳細介紹|Hero_TheFlash]]
 
 ## Wisp 靈靈

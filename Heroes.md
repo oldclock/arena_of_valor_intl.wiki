@@ -2,7 +2,7 @@
 
 ## Volkath 安格列
   * Warrior/Assassin 戰士/刺客 (突進)
-  * 2019/09/30 贊尼爾聖典 第10篇章 ??
+  * 2019/09/30 贊尼爾聖典 第10篇章
   * [[詳細介紹|Hero_Volkath]]
 
 ## Ishar 依夏
@@ -75,26 +75,34 @@
 
 ## Quillen 奎倫
   * Assassin 刺客
+  * 2018/11/16 直購 20888/590
   * [[詳細介紹|Hero_Quillen]]
 
 ## Elsu 蘇
   * Marksman/Assassin 射手/刺客
-  * 2018/ 贊尼爾聖典 第2篇章
+  * 2018/10/22 贊尼爾聖典 第2篇章
   * [[詳細介紹|Hero_Elsu]]
 
 ## Wiro 維羅
+  * Tank 坦克
+  * 2018/10/10 直購 23888/690
   * [[詳細介紹|Hero_Wiro]]
 
 ## Richter 瑞克 (Ruike)
+  * 2018/09/28 直購 20888/590
   * [[詳細介紹|Hero_Richter]]
 
 ## Y'bneth 古木
+  * 2018/09/08~17 樹人之心兌換新英雄古木
+  * 2018/09/17 直購 18888/490
   * [[詳細介紹|Hero_Ybneth]]
 
 ## Annette 安奈特
+  * 2018/08/31 直購 18888/490
   * [[詳細介紹|Hero_Annette]]
 
 ## Amily 艾蜜莉 (Emily)
+  * 2018/08/09 直購 20888/590
   * [[詳細介紹|Hero_Amily]]
 
 ## Roxie 諾可西 (Roxi)
@@ -103,6 +111,7 @@
   * [[詳細介紹|Hero_Roxie]]
 
 ## Baldum 伯頓
+  * 2018/06/29 直購 20888/590
   * [[詳細介紹|Hero_Baldum]]
 
 ## Marja 瑪迦

@@ -1,5 +1,10 @@
 # 傳說對決 英雄列表
 
+## Krizzix 卡瑞茲
+  * Support 輔助 (團控)
+  * 2019/10/12 傳說三週年登入免費送
+  * [[詳細介紹|Hero_Krizzix]]
+
 ## Volkath 安格列
   * Warrior/Assassin 戰士/刺客 (突進)
   * 2019/09/30 贊尼爾聖典 第10篇章
@@ -304,7 +309,5 @@
   * Marksman 射手 (突進/收割)
 ## 狄拉克
   * Mage 法師 (團控)
-## 卡瑞茲
-  * Support 輔助 (團控)
 ## 綺蘿
   * Assassin/Mage 刺客/法師 (突進/收割)

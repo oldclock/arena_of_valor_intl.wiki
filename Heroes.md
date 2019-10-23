@@ -2,6 +2,7 @@
 
 ## Elandoor 蘭鐸
   * Marksman 射手 (突進/收割)
+  * 2019/10/28 贊尼爾聖典 第11篇章
   * [[詳細介紹|Hero_Elandoor]]
 
 ## Krizzix 卡瑞茲

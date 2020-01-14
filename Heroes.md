@@ -2,6 +2,8 @@
 
 ## Keera 綺蘿
   * Assassin/Mage 刺客/法師 (突進/收割)
+  * 2020/01/24 登入免費送
+  * [[詳細介紹|Hero_Keera]]
 
 ## Dirak 狄拉克
   * Mage 法師 (團控)

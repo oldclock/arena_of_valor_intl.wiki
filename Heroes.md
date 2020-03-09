@@ -1,8 +1,13 @@
 # 傳說對決 英雄列表
 
+## Paine 潘因
+  * Tank 坦克
+  * 2020/03/??
+  * [[詳細介紹|Hero_Paine]]
+
 ## Ata 阿塔
   * Tank 坦克
-  * 2020/02/21
+  * 2020/02/21 直購 20888/590
   * [[詳細介紹|Hero_Ata]]
 
 ## Keera 綺蘿
@@ -18,6 +23,7 @@
 ## Elandoor 蘭鐸
   * Marksman 射手 (突進/收割)
   * 2019/10/28 贊尼爾聖典 第11篇章
+  * 2020/03/03 直購 20888/590
   * [[詳細介紹|Hero_Elandoor]]
 
 ## Krizzix 卡瑞茲
@@ -51,6 +57,7 @@
 ## Zip 皮皮
   * Support/Tank 輔助/坦克 (突進/團控)
   * 2019/07/08 贊尼爾聖典 第8篇章
+  * 2019/11/20 直購 23888/690
   * [[詳細介紹|Hero_Zip]]
 
 ## Enzo 銀晝
@@ -108,6 +115,7 @@
 ## Elsu 蘇
   * Marksman/Assassin 射手/刺客
   * 2018/10/22 贊尼爾聖典 第2篇章
+  * 2019/01/11 直購 23888/690
   * [[詳細介紹|Hero_Elsu]]
 
 ## Wiro 維羅
@@ -147,10 +155,12 @@
   * [[詳細介紹|Hero_Marja]]
 
 ## Arum 艾瑞
+  * 2018/05/18 直購 20888/590
   * [[詳細介紹|Hero_Arum]]
 
 ## Rourke 洛克
   * Warrior/Marksman 戰士/射手
+  * 2018/04/27 直購 18888/490
   * [[詳細介紹|Hero_Rourke]]
 
 ## The Flash 閃電俠
@@ -160,6 +170,7 @@
 
 ## Wisp 靈靈
   * Marksman 射手
+  * 2018/03/16 直購 18888/490
   * [[詳細介紹|Hero_Wisp]]
 
 ## Liliana 莉莉安 (Lilianna)
@@ -196,8 +207,9 @@
 ## Kil'Groth 凱格路士
 
 ## Tel'Annas 特爾安娜絲
-  * [[詳細介紹|Hero_TelAnnas]]
-  * Marksman [[https://moba.garena.tw/game/hero/46|Hero page]]
+  * Marksman 射手
+  * 2017/07/21 直購 20888/590
+  * [[https://moba.garena.tw/game/hero/46|官方介紹]] [[詳細介紹|Hero_TelAnnas]]
   * **Story**
     * //告別沉湎千年的夢境之後，甦醒的精靈族女王特爾安娜絲，再一次煥發出了宛如晨星般的璀璨光芒。//
     * 
@@ -327,5 +339,8 @@
 ------
 # 尚未推出英雄(體驗服)
 
+## 若依
 
-## 潘因
+## 哲卡
+
+## 拉維爾

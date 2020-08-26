@@ -1,5 +1,12 @@
 # 傳說對決 英雄列表
 
+## Sinestrea 蘇離
+  * Assassin/Warrior 刺客/戰士
+  * 2020/08/21
+  * [[詳細介紹|Hero_Sinestrea]]
+
+### TODO 補上這區間的英雄
+
 ## Paine 潘因
   * Tank 坦克
   * 2020/03/??

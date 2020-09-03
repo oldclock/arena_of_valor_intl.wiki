@@ -1,20 +1,38 @@
 # 傳說對決 英雄列表
 
 ## Sinestrea 蘇離
-  * Assassin/Warrior 刺客/戰士
-  * 2020/08/21
+  * Assassin/Warrior 刺客/戰士 (突進/收割)
+  * 2020/08/21 直購 20888/590
   * [[詳細介紹|Hero_Sinestrea]]
 
-### TODO 補上這區間的英雄
-## 若依
-## 薩加
-## 拉維爾
-## 索文
-## ??
+## Thorne 索文
+  * Marksman 射手
+  * 2020/07/17 直購 20888/590
+  * [[詳細介紹|Hero_Thorne]]
+
+## Allain 亞連
+  * Warrior 戰士 (先手)
+  * 2020/06/16 直購 20888/590
+  * [[詳細介紹|Hero_Allain]]
+
+## Zata 颯枷
+  * Assassin/Mage 刺客/法師 (突進/收割)
+  * 2020/05/21 直購 20888/590
+  * [[詳細介紹|Hero_Zata]]
+
+## Rouie 若伊
+  * Support 輔助 (團隊增益)
+  * 2020/05/02 登入免費送
+  * [[詳細介紹|Hero_Rouie]]
+
+## Lavie 拉維爾
+  * Marksman 射手 (先手)
+  * 2020/04/12 直購 20888/590
+  * [[詳細介紹|Hero_Lavie]]
 
 ## Paine 潘因
-  * Tank 坦克
-  * 2020/03/??
+  * Assassin/Mage 刺客/法師 (突進)
+  * 2020/03/13 直購 20888/590
   * [[詳細介紹|Hero_Paine]]
 
 ## Ata 阿塔
